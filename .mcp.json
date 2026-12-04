@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "forma": {
+      "command": "sh",
+      "args": ["-c", "command -v forma-mcp >/dev/null 2>&1 && exec forma-mcp || { cd \"${TMPDIR:-/tmp}\" && exec npx -y -p forma-3d forma-3d-mcp; }"]
+    }
+  }
+}
